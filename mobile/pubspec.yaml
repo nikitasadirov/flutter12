@@ -1,0 +1,19 @@
+name: my_ai_assistant
+description: Мобильный AI-чат с историей диалогов.
+publish_to: 'none'
+version: 1.0.0+1
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  dio: ^5.8.0+1
+  image_picker: ^1.1.2
+  speech_to_text: ^7.3.0
+  intl: ^0.20.2
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+flutter:
+  uses-material-design: true
